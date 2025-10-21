@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New FreeCoodeCamp</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <main>
+        <nav>
+        <div class="header">
+       
+                <input type="search" placeholder="Search our new articles, Tutorials and books">
+               <ul>
+                   <li style="font-size: 30px; font-family: cursive; margin-top: -6px;">FreeCodeCamp</li>
+                   <li style="margin-top: -8px; margin-right: -400px;">Forum</li>
+                   <button >Donate</button>
+               </ul>
+            
+        </div>
+                <h2 class="secondNav">Learn to Code <a href="">-free 3000-hour curriculum</a></h2>
+           
+            </nav> 
+
+
+<br>
+<br>
+
+
+        <section class="sectionpart">
+            <div class="firstsection">
+                <p>FEBRUARY 3, 2020
+                    / <a href="">#CSS</a></p>
+                    <h1>CSS Unit Guide: CSS em, rem, vh, vw, and more, Explained</h1>
+                    <br>
+                    <br>
+                    <img src="/images/firstpic.jpg" alt="">
+
+            </div>
+            <br>
+
+            <div class="secondsection">
+                <p class="first_cssheading">Many CSS properties like <b class="backcolor">width</b>,<b class="backcolor">margin</b>, <b class="backcolor">margin</b>, and <b class="backcolor">font-size</b> take a length, and CSS has many different ways to express length.</p>
+
+                    <p class="css_text">In CSS, length is a number an a unit with no whitespace. For example, <b class="backcolor">5px</b>, <b class="backcolor">0.9em</b>, and so on.</p>
+                    
+                   <p class="css_text"> There are two general kinds of units used for length and size in CSS: absolute and relative.</p>
+                    <br>
+                    <h1 class="first_subheading">Absolute Length Units</h1>
+
+                    <div class="css_text">
+                    <p class="css_text">
+                        Absolute length units are based on an actual physical unit, and are generally considered to be the same 
+                        size across devices. However, depending on your screen size and quality, 
+                        or settings in your browser or OS, there may be some exceptions.</p>
+              
+                
+                        <p class="css_text">Here are some common absolute length units in CSS:</p>
+                
+                        <p class="css_text"><b class="backcolor">px</b></p>
+                        
+                            <p>Pixels, or <b class="backcolor">px</b>, are one of the most common length units in CSS.</p>
+                            
+                            <p> In CSS, 1 pixel is  formally defined as 1/96 of an inch. All other absolute length units are based on this definition of a pixel.
+                            
+                           <p> But when that standard was originally formulated, most monitors had a resolution of 1024 x 768, and a DPI (dots per inch) of 96.</p>
+                            
+                           <p> Screens on modern devices have much higher resolutions and DPIs, so a line that's 96 pixels long may not measure exactly 1 inch, depending on the device.</p>
+                            
+                           <P> Even though sizing in pixels can vary across devices, it's generally considered better to use pixels for screens.</P>
+                            
+                           <P>If you know that your page will be printed on a high quality printer, then you may consider using another unit like <b class="backcolor">cm</b> or <b class="backcolor">mm</b>.</P> 
+                            
+                            <p>You can read more about the history of the pixel unit and why a CSS inch doesn't always match a physical inch in this article.</p>
+                                <br>
+                            
+                                <p><b class="backcolor">cm</b></p>
+                                <p>
+                                    Centimeters.
+                                    
+                                    In CSS, <b class="backcolor">1cm</b> is roughly 37.8 pixels, or about 25.2/64 of an inch.</p>
+                                    <br>
+                                    
+                                    <p><b class="backcolor">mm</b></p>
+                                    <p>
+                                        Millimeters.
+                                        
+                                        In CSS,<b class="backcolor">1mm</b> is roughly 3.78 pixels, or 1/10th of a centimeter.</p>
+                                        <br>
+                                        
+                                        <p><b class="backcolor">in</b></p>
+                                        <p>Inches.
+
+                                            In CSS,<b class="backcolor">1in</b> is roughly 96 pixels, or about 2.54cm.</p>
+                                            <br>
+                                        
+                                            <p><b class="backcolor">pt</b></p>
+                                            <p>Points.
+
+                                                In CSS, <b class="backcolor">1pt</b> is roughly 1.3333 pixels, or 1/72th of an inch.</p>
+                                                <br>
+                                        
+                                                <p><b class="backcolor">pc</b></p>
+                                                <p>Picas.
+
+                                                    In CSS,<b class="backcolor">1pc</b>is roughly 16 pixels, or 1/6 of an inch.</p>
+                                                  </div>
+                                                    <br>
+                                                
+                                                    <h2 class="first_subheading" >Relative Length Units</h2>
+                                                    <p>Relative length units are relative to another element's size or settings. For example, 
+                                                        the relative font size of an element may be calculated using the parent element's font size.</p>
+                                                        <br>
+                                                        <p>Here are some common relative length units:</p>
+                                                        <p><b class="backcolor">em</b></p>
+                                                        <p>The CSS <b class="backcolor">em</b> unit gets its name from a typographical unit. In typography, the term em "was originally a reference to
+                                                             the width of the capital M in the typeface and size being used".</p>
+
+                                                             <p> When used with the <b class="backcolor">font-size</b> property,  <b class="backcolor">em</b> inherits the  <b class="backcolor">font-size</b> from its parent element:</p>
+                                                            <br>
+                                                        
+                                                            <div class="coding_structure">
+                                                                <p style="margin-left: 15px;">
+                                                                    .container {
+                                                                        <br> <b  style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">font-size: 16px;</b>
+                                                                      }
+                                                                      </p>
+                                                                      <p style="margin-left: 15px;">
+                                                                      .container p {
+                                                                        <br> <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">font-size: 1em;</b>f
+                                                                      }
+                                                                    </p>
+                                                                    <p style="margin-left: 15px;">
+                                                                       .container h2 {
+                                                                        <br> <b  style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">font-size: 3em;</b>
+                                                                      }
+                                                                    </p>
+                                                                     <p style="margin-left: 15px;">.container h3 {
+                                                                       <br> <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">font-size: 2em;</b>
+                                                                      }
+                                                                </p>
+                                                            </div>
+                                                            <br>
+                                                            <p>In this example, the <b class="backcolor">font-zize</b>  of <b class="backcolor">p</b> is <b class="backcolor">16px</b> (16 1).
+                                                               Meanwhile, the <b class="backcolor">font-zize</b> of <b class="backcolor">h2</b> is <b class="backcolor">48px</b> (16 3), and<b class="backcolor">32px</b> for the <b class="backcolor">h3</b>(16 * 2).
+                                                              <br>
+                                                              <br>
+                                                                If <b class="backcolor">em</b> is used with another property like <b class="backcolor">width</b>, <b class="backcolor">em</b> is calculated using the size of the targeted element.</p>
+                                                                <br>
+                                                                <p><b class="backcolor">rem</b></p>
+                                                                <p>Root <b class="backcolor">em</b>. This relative unit is not affected by the size or setting of a parent element, 
+                                                                    and is instead based on the root of the document. For websites, the root of the document is the <b class="backcolor">html</b> element.</p>
+                                                                    <br>
+                                                                    <div style="  background-color:rgb(216, 215, 215);
+                                                                    width: 40%;
+                                                                    height: 100px;  padding-top: 10px;
+                                                                     font-size: 20px;
+                                                                     color: rgb(18, 165, 18);
+                                                                        line-height: 35px;">
+                                                                        <p style="margin-left: 15px;">p {
+                                                                          <br>
+                                                                           <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;"> font-size: 1.25rem;</b>
+                                                                          }</p>
+                                                                    </div>
+                                                                    <p>In most browsers, the default font size is 16, so the  <b class="backcolor">font-zize</b>  of <b class="backcolor">html</b> 
+                                                                       elements is  <b class="backcolor">16px</b> . So in this case,  <b class="backcolor">p</b> is <b class="backcolor">20px</b>  (16 * 1.25).
+                                                                      <br>
+                                                                      <br>
+                                                                        But if a user changes their browser's default font size, then the  <b class="backcolor">font-zize</b>  of <b class="backcolor">p</b>  will scale up or down accordingly.</p>
+                                                                        <br>
+                                                                        <p> <b class="backcolor">%</b> </p>
+                                                                        <p>Percentages, or the percent size relative to the parent's size:</p>
+                                                                        <br>
+                                                                        <div style="  background-color:rgb(216, 215, 215);
+                                                                        width: 40%;
+                                                                        height: 250px;  padding-top: 10px;
+                                                                         font-size: 20px;
+                                                                         color: rgb(18, 165, 18);
+                                                                            line-height: 35px;">
+                                                                            <p style="margin-left: 15px;">div {
+                                                                              <br>
+                                                                                <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">width: 400px;</b>
+                                                                              }
+                                                                            </p>
+                                                                            <p  style="margin-left: 15px;" >
+                                                                              div p {
+                                                                                <br>
+                                                                                <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">width: 75%;</b>
+                                                                              }</p>
+                                                                        </div>
+                                                                        <p>Since the parent’s width is  <b class="backcolor">400px</b>, the width of the inner paragraph is be  <b class="backcolor">300px</b> (400 * .75).</p>
+                                                                        <br>
+                                                                        <p> <b class="backcolor">vw</b></p>
+                                                                        <p>View width.  <b class="backcolor">1vw</b> is 1% of the width of the viewport.</p>
+                                                                        <br>
+                                                                        <p>For example:</p>
+                                                                     <div style="  background-color:rgb(216, 215, 215);
+                                                                     width: 40%;
+                                                                     height: 100px;  padding-top: 10px;
+                                                                      font-size: 20px;
+                                                                      color: rgb(18, 165, 18);
+                                                                         line-height: 35px;">
+                                                                            <p style="margin-left: 15px;">body {
+                                                                               <br> <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">width: 100vw;</b>
+                                                                              }</p>
+                                                                        </div>
+                                                                        <p>Since the <b class="backcolor">body</b> element is set to  <b class="backcolor">100vw</b>, or 100% of the viewport's width, it will take up the full width available to it.
+                                                                             So if you resize your browser to 690 pixels wide, then the <b class="backcolor">body</b> will take up all 690 pixels in width.</p>
+                                                                             <br>
+                                                                             <p> <b class="backcolor">vh</b></p>
+                                                                             <p>View height.  <b class="backcolor">1vh</b> is 1% of the height of the viewport.</p>
+                                                                             
+                                                                             <p>For example:</p>
+                                                                             <div style="  background-color:rgb(216, 215, 215);
+                                                                             width: 40%;
+                                                                             height: 100px;  padding-top: 10px;
+                                                                              font-size: 20px;
+                                                                              color: rgb(18, 165, 18);
+                                                                                 line-height: 35px;" >
+                                                                                 <p style="margin-left: 15px;">
+                                                                                div {
+                                                                                    <br> <b style="color: rgb(233, 53, 83); font-weight: lighter; margin-left: 20px;">height: 50vh;</b>
+                                                                                  }
+                                                                                </p>
+                                                                             </div>
+                                                                             <p>The  <b class="backcolor">div</b> will fill 50% of the viewport's height. 
+                                                                                 So if the browser window is 900 pixels high, the <b class="backcolor">height</b> of the <b class="backcolor">div</b> will be 450 pixels.</p>
+                                                                                 <br>
+                                                                                 <p> <b class="backcolor">ex</b></p>
+                                                                                 <p>The CSS  <b class="backcolor">ex</b> unit gets its name from x-height in typography, or "the height of the letter x in the font".
+                                                                                      In many fonts, the lowercase x character is usually about half the height of the largest character.</p>
+                                                                                      <img src="/images/2ndpic.webp" alt="" style="padding-top: 20px; padding-bottom: 20px;">
+                                                                                      <br>
+                                                                                      <p><a href="" style="color: black;">Source</a></p>
+                                                                                      <p>In CSS, <b class="backcolor">1ex</b> is the x-height of the font, or half of <b class="backcolor">1em</b>.             
+                                                                                              <br>
+                                                                                        But since the size of the lowercase x character can vary significantly based on the font,
+                                                                                         the CSS <b class="backcolor">ex</b> unit is rarely used.</p>
+                                                                                         <br>
+                                                                                         <p><b class="backcolor">ch</b></p>
+                                                                                         <p>Character unit. The CSS <b class="backcolor">ch</b> unit is defined as the width of the character 0 (zero, or U+0030) of the font.
+                                                                                                      <br>
+                                                                                            While the <b class="backcolor">ch</b>unit works as an exact measurement for monospaced / fixed width fonts like Courier, it can be unpredictable with proportional fonts like Arial.
+                                                                                            <br>
+                                                                                            For example, if your font is Courier and you set an element's 
+                                                                                            width to <b class="backcolor">60ch</b>, that element will be 60 exactly 60 characters wide.
+                                                                                            <br>
+                                                                                            But if your font is Arial and you set an element's width to 
+                                                                                            <b class="backcolor">60ch</b> there's no telling how wide the element will be – characters may overflow the container, or fall short.</p>
+                        <img src="/images/3rdpic.webp" alt=""  style="padding-top: 20px; padding-bottom: 20px;">
+                         <br>
+                        <p><a href="" style="color: black;">Source</a></p>
+                        <p>Check out this article for an in-depth explanation of the  <b class="backcolor">ch</b>  unit, and to see some examples.</p>
+                      <br>
+                                                                                           
+                        <p> <b class="backcolor">vmin</b>  <b>and</b> <b class="backcolor">vmax</b> </p>
+                        <p>Viewport minimum (<b class="backcolor">vmin</b>) and viewport maximum (<b class="backcolor">vmax</b>) 
+                          units are based on the values of <b class="backcolor">vw</b>and <b class="backcolor">vh</b>.</p>
+                          <br>
+                        <p><b class="backcolor">1vmin</b>is 1% of the viewport's smallest dimension, and <b class="backcolor">1vmax</b> is 1% of the viewports largest dimension.
+                            <br>
+                            For example, imagine a browser window that is 1200 pixels wide and 600 pixels high. In this case, <b class="backcolor">1vmin</b> is<b class="backcolor">6px</b>(1% of<b class="backcolor">vh</b>,
+                             which is smaller at 600 pixels).
+                             Meanwhile, <b class="backcolor">1vmax</b> is <b class="backcolor">12px</b> (1% of <b class="backcolor">vh</b>, which is the larger value at 1200 pixels).</p>
+
+                          <hr>
+                            <br>
+                            <p>If you read this far, thank the author to show them you care. <button class="ending_btn">Say Thanks</button></p>
+                            <p>Learn to code for free. freeCodeCamp's open source curriculum has helped more than 40,000 people get jobs as developers. <button class="ending_btn">Get started</button>
+                                                                
+            </div>
+        </section>
+
+    </main> 
+</body>
+</html>

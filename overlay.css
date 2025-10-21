@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+section {
+    
+    width: 100%;
+    height: 1000px;
+    background-image: url(/images/netflix.jpg);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.618);
+}
+
+/* for new.html overlay design */
+
+main {
+    width: 100%;
+    height: 1000px;
+    background-image: url(/images/netflix.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.overlay {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.618);
+
+}
